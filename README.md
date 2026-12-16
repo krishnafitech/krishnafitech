@@ -2,7 +2,7 @@
 
 Solution Architect in ERP, EPM and FP&A. Around 15 years in finance systems. Based in Bengaluru, India.
 
-I work on Workday Adaptive Planning, Workday Financials, OneStream and Oracle EPM Cloud. I build Python and machine learning labs and AI agents for real finance systems problems, and write about them at [financeaidata.com](https://financeaidata.com/).
+I work on Workday Adaptive Planning, Workday Financials, OneStream and Oracle EPM Cloud. I build Python and machine learning labs and AI agents for real finance systems problems, and write about them.
 
 **Repos**
 
