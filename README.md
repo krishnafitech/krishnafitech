@@ -10,6 +10,7 @@ I work on Workday Adaptive Planning, Workday Financials, OneStream and Oracle EP
 |---|---|
 | [financeaidata](https://github.com/krishnafitech/financeaidata) | 40 Python ML labs for Adaptive Planning, Workday Financials, OneStream, Oracle EPM, FP&A and Indian markets. Runs in Colab. |
 | [finance-ai-agents](https://github.com/krishnafitech/finance-ai-agents) | AI agents for variance commentary, journal review and workforce plan checks |
+| [budget-submission-checker](https://github.com/krishnafitech/budget-submission-checker) | Checks a budget submission for extra zeros, missing zeros, flipped signs and the year typed into one month |
 | [adaptive-planning-toolkit](https://github.com/krishnafitech/adaptive-planning-toolkit) | Adaptive Planning checklists, templates, backtracing method and validation scripts |
 | [workday-integration-patterns](https://github.com/krishnafitech/workday-integration-patterns) | EIB, RaaS, Core Connector and Studio patterns, with a RaaS Python client |
 | [finance-data-architecture](https://github.com/krishnafitech/finance-data-architecture) | ERP, EPM, BI and AI reference architectures |
