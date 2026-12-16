@@ -21,7 +21,3 @@ I work on Workday Adaptive Planning, Workday Financials, OneStream and Oracle EP
 - Workday Financials, Workday Studio, Prism, Extend
 - OneStream and Oracle EPM Cloud
 - AI and ML for FP&A, EPM and ERP
-
-**Find me**
-
-[Blog](https://financeaidata.com/) · [LinkedIn](https://www.linkedin.com/in/krishnafintech) · [Newsletter](https://www.linkedin.com/newsletters/financeaidata-7109369746189422592/) · [YouTube](https://www.youtube.com/@FinanceAIData)
